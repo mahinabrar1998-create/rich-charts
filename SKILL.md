@@ -46,6 +46,10 @@ against that objective. Then name the shape
 of the data and look it up in `references/form-picker.md`. When several
 rows fit, take the one that matches the job line.
 
+When the host already draws this kind of chart (a funnel, a map, a trend),
+open that chart and match its form and style, because the person has
+already chosen how it should look.
+
 When the data has no shape beyond bare categories and one measure (no time,
 parts of a whole, stages, pairs of values, target or small count), one
 focused bar chart is the best answer: draw it, say why, and skip the round.
@@ -55,7 +59,9 @@ focused bar chart is the best answer: draw it, say why, and skip the round.
 - **Before** is today's chart, redrawn as it looks now.
 - **After A** and **After B** are the two new options. One is a richer form
   whenever the data has a shape; the other is a second richer form, or the
-  plain form when the Before is not already plain.
+  plain form when the Before is not already plain. When only one good new
+  form exists, show one After, because a weak second option wastes the
+  person's time.
 - From raw data there is no Before: show **Option A** and **Option B**, one of them plain
   (bars, a line, a table), so the person can compare rich against simple.
 - **One chart per option.** When there is a breakdown or a trend per item,
@@ -82,9 +88,11 @@ focused bar chart is the best answer: draw it, say why, and skip the round.
   and two lines on each option, and say so.
 - Name them Before, After A, After B (from raw data: Option A, Option B).
   Draw each chart the way the product
-  would show it, with only its own title. Put your explanation **below**
-  the chart, clearly marked as a note (for example "Note: best at ... weak
-  at ..."), so it reads as your comment and not as part of the chart.
+  would show it, with only its own title. **Below** each new option put a
+  short note headed "Note:" with three parts and nothing else: "Best at
+  ...", "Weak at ...", "Motion: ...". What a colour or mark means goes
+  inside the chart as a legend or label, because the chart must stand on
+  its own and the note is only your comment.
   Give your pick (when there is a Before, it may win), and ask.
 
 Go straight to the build when the person named the form, an approved design

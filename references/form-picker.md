@@ -6,8 +6,8 @@ exit.
 
 | Shape of the data | Richer forms | Plain form | Richer loses when |
 |---|---|---|---|
-| Stages with drop-off (all -> some -> fewer) | flow with ribbons; tapered funnel | step bars with % kept | fewer than 3 stages; stages are not subsets |
-| Stages that end in a split (e.g. the last stage broken into ranks) | flow whose last column is the split; funnel with a stacked last band | step bars plus one stacked bar for the split | the split has more than ~4 parts |
+| Stages with drop-off (all -> some -> fewer) | banded funnel (see below) | step bars with % kept | fewer than 3 stages; stages are not subsets |
+| Stages that end in a split (e.g. the last stage broken into ranks) | banded funnel with a stacked last band; flow whose last column is the split | step bars plus one stacked bar for the split | the split has more than ~4 parts |
 | Parts of a whole (adds up to 100%) | stacked bar or pie/donut, top parts + Other, numbers printed; a tooltip or second row for nested parts | one stacked bar + legend | n/a: these are the preferred forms. Blocks sized by share (treemap) only as a second option when there are many nested parts |
 | Parts of a whole over time | stacked columns, top 3 + Other, totals on top | lines, at most 4 | more than 4 layers after folding |
 | Change over time, 1-2 series | line or area with change figure; small multiples on one shared scale | line | series on different units (use aligned small multiples) |
@@ -59,6 +59,19 @@ exit.
 
 The question-to-family method comes from the FT Visual Vocabulary and
 data-to-viz.com. When a shape is not in this table, read `chart-types.md`.
+
+## Funnels are stacked bands
+
+With no host funnel to match, draw the funnel as centred bands stacked top
+to bottom, one per stage. Each band narrows from its own stage's width to
+the next stage's width. Ease the widths (square root) so a small step still
+shows as a shape; this is honest because every count is printed. Beside
+each band print the stage name, the count in large type, a chip with the
+% that went on, and the number that stopped. Under the funnel print one
+overall figure (for example "3.1% of visits became customers"). Shade the
+bands in steps of one colour. Keep ribbon flows for the sources -> stages
+-> outcomes shape, because on a simple funnel the last ribbons get too thin
+to read.
 
 ## Maps use real land shapes
 
