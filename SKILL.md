@@ -1,0 +1,175 @@
+---
+name: rich-charts
+description: Redraw a chart, or draw one from raw data, as a Before and two After options shown as a picture. Runs only when typed as /rich-charts.
+disable-model-invocation: true
+license: MIT
+author: Mahin Abrar
+core_max_lines: 175
+---
+
+# Rich charts: pick the form, show real options, keep it readable
+
+A chart is boring when its form says nothing about the data, and slow when
+the form is clever but hard to read. The aim is **the richest form that
+still reads in five seconds.** Everything below is guidance with its reason.
+When a case is not covered, or a rule would make this chart worse, use your
+judgment and say in one line what you did and why.
+
+## 0. Settings: read them from the work
+
+Take these from the request, the product or the file. Ask one short question
+when a setting changes what you draw and cannot be found.
+
+| Setting | Default | Where it comes from |
+|---|---|---|
+| Design system | the host's own | product tokens, an approved mockup, a brand file |
+| Medium | product screen | screen, slide, report, chat. Slides and print have no hover, so everything must be visible |
+| Motion | on, where it shows something | off for print and under reduced-motion |
+| Headline stating the finding | off | on when asked, or when sibling charts on the slide or report carry one |
+| Meaning of colours | the host's | "good" and "bad" colours differ by product, so read them from the host |
+
+## 1. Starting from raw data (no chart yet)
+
+Given a data file or pasted rows: read the header, about 20 rows and the row
+count, and use a script for sums, so the full file stays out of the chat.
+Note each column's kind (time, category, number, stage, place) and anything
+odd (blanks, mixed units, totals mixed in with rows). When the person gave
+no question, name the one or two most useful questions the data can answer
+and chart the first. One chart per question. There is no Before.
+
+## 2. Name the job, then the shape
+
+First find the chart's objective: what the reader decides or checks with
+it. Read its title, the numbers beside it and the page around it. Then
+write one line: *"This chart lets the reader see ___."* Judge every option
+against that objective. Then name the shape
+of the data and look it up in `references/form-picker.md`.
+
+When the data has no shape beyond bare categories and one measure (no time,
+parts of a whole, stages, pairs of values, target or small count), one
+focused bar chart is the best answer: draw it, say why, and skip the round.
+
+## 3. Show the options
+
+- **Before** is today's chart, drawn as it is.
+- **After A** and **After B** are the two new options. One is a richer form
+  whenever the data has a shape.
+- From raw data there is no Before: show **A** and **B**, one of them plain
+  (bars, a line, a table), so the person can compare rich against simple.
+- **One chart per option.** When there is a breakdown or a trend per item,
+  put it in the tooltip of the main chart: the total, then each part with
+  its figure and change, or a small trend line. This keeps the card calm.
+  Style the tooltip from the theme it sits in: the theme's card surface,
+  border and text colours (light in a light theme, dark in a dark theme),
+  so it looks like part of the product. Draw the open tooltip beside the
+  hovered mark, so the mark stays visible.
+  When the parts are subcategories the reader will want to compare, let
+  the category open into its sub-rows on click (`form-picker.md`), because
+  a tooltip shows one category at a time; in the picture, draw one row open.
+  Use small charts side by side when the person asks to compare shapes.
+- Use real marks, real or realistic numbers, the host's design system and
+  the size of the card it will sit in (about 600 px wide when unknown),
+  because people choose by seeing the real thing.
+- Think through the hard cases (empty, one item, a tiny share next to a huge
+  one, many categories) and fold extras into "Other" or "N more".
+- **Show the options as one picture in the chat**, with a tooltip drawn open
+  when it carries the breakdown. The HTML is a working file.
+- Name them Before, After A, After B. Draw each chart the way the product
+  would show it, with only its own title. Put your explanation **below**
+  the chart, clearly marked as a note (for example "Note: best at ... weak
+  at ..."), so it reads as your comment and not as part of the chart.
+  Give your pick (Before may win), and ask.
+
+Go straight to the build when the person named the form, an approved design
+fixes it, or step 2 ended at plain bars or one number. Run the round
+whenever the person asks for it.
+
+## 4. Five-second check
+
+A richer form earns its place when:
+
+1. A new reader can say what it shows in about five seconds.
+2. Key numbers are printed on or next to it, so no one has to judge areas.
+3. Every series can be told apart and named.
+4. It works without hover on a medium that has none.
+
+When it misses one, fix it once. When it still misses, go with the plainer
+option. Then check it against `references/readability-rules.md`.
+
+## 5. Colours tell segments apart
+
+Where the colours come from, in this order:
+
+1. **The design system has chart colour rules:** follow them. When they give
+   two segments near-alike colours, say so once and offer a clearer pair.
+2. **A design system without chart colour rules:** use its colours and pick
+   the most distinct ones (for example brand colour against grey).
+3. **No design system:** pick distinct colours yourself. A safe set that
+   also works for colour-blind readers: blue `#0072B2`, orange `#E69F00`,
+   green `#009E73`, pink `#CC79A7`, sky `#56B4E9`, red-orange `#D55E00`,
+   grey `#999999` for "Other".
+
+Look for a design system first: a tokens or theme file, CSS variables, a
+brand file, the colours of charts already on the page.
+
+In every case, segments that mean different things should look clearly
+different at a glance: a different hue, or a big light-dark gap. Check each
+pair that touches, and each segment against the card. Parts inside one group
+can be tints of the group's colour. A series keeps its colour on every
+sibling chart, so the reader learns it once.
+
+## 6. Honesty
+
+- Compare like with like: same unit, time base and scale.
+- The chart and any number beside it agree.
+- Show missing data as a gap or "No data", so it is not read as zero.
+- Use percent for shares; with a base under 10, the count ("1 of 3") is clearer.
+- On a tiny base, say "up from 3" rather than "+200%".
+- Show every change with its sign and an arrow: a rise as a green up arrow
+  with "+", a fall as a red down arrow with "-", no change in grey. First
+  copy how the host already shows change (its arrows, colours and wording).
+  When a rise is bad for the reader (cost, errors), keep the arrow's
+  direction and swap the colours. The sign and arrow carry the meaning, so
+  it still reads without colour.
+- Give a known threshold a labelled line.
+- For one value, print the number.
+
+## 7. Motion shows something
+
+Motion makes a chart feel alive when it follows the data: marks growing in
+data order, a mark gliding to its new size when a filter changes, movement
+along a path that means flow, a split that reveals what is inside. Give
+every option an entrance and a change motion, drawn from
+`references/motion-rules.md` (timings, order, easing, when to skip). In
+the picture, show the motion as three small frames (start, middle, end)
+with one line on what moves. The still state is complete on its own, and
+under reduced-motion the chart shows its final state at once.
+
+## 8. Trim, then build what was picked
+
+Keep each label, gridline, border and caption only when it adds something
+the mark does not already say. Let the chart fill its card. Long tables
+become top ten plus "N more". The picked option is the spec: build the same
+form, shades, spacing and motion.
+
+## 9. Keep it cheap
+
+- Do the round yourself; use a helper when the chart's code spans many files.
+- Read the chart's own component and the colour token file.
+- Draw the options as one plain HTML file with inline SVG or CSS.
+- One render, one picture, one look. Light theme in the round; check dark
+  and hover on the picked option.
+- Reference files: `form-picker.md`, `readability-rules.md` and
+  `motion-rules.md` each run;
+  `chart-types.md` when the picker has no row; `template-sources.md` when
+  the picked form is new to the host.
+- A `dataviz` skill, when installed, helps with mark, tooltip and legend
+  details. This skill works without it.
+- Reply with the picture, the small table, the pick and one question.
+
+## Code
+
+Start from the host's chart library and its existing charts. For a form the
+host has not drawn before, open one example from
+`references/template-sources.md` and redraw it in the host's stack. Check
+the licence before copying code, and ask before adding a library.

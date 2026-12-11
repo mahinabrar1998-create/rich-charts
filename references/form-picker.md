@@ -1,0 +1,60 @@
+# Form picker: shape of the data -> options to render
+
+Use after writing the job line. "Richer" goes in the option round next to
+"Plain". "Richer loses when" is the early exit.
+
+| Shape of the data | Richer forms | Plain form | Richer loses when |
+|---|---|---|---|
+| Stages with drop-off (all -> some -> fewer) | flow with ribbons; tapered funnel | step bars with % kept | fewer than 3 stages; stages are not subsets |
+| Stages that end in a split (e.g. the last stage broken into ranks) | flow whose last column is the split; funnel with a stacked last band | step bars plus one stacked bar for the split | the split has more than ~4 parts |
+| Parts of a whole (adds up to 100%) | stacked bar or pie/donut, top parts + Other, numbers printed; a tooltip or second row for nested parts | one stacked bar + legend | n/a: these are the preferred forms. Blocks sized by share (treemap) only as a second option when there are many nested parts |
+| Parts of a whole over time | stacked columns, top 3 + Other, totals on top | lines, at most 4 | more than 4 layers after folding |
+| Change over time, 1-2 series | line or area with change figure; small multiples on one shared scale | line | series on different units (use aligned small multiples) |
+| Rank changing over time | bump chart; slope chart for two dates | sorted table with change | more than ~8 lines |
+| Many series over time (more than about 4 lines) | one bar chart of the items with each trend line in its tooltip; stacked columns top 3 + Other; time grid (rows = items, colour = value); slope chart for start vs end | top 3 lines + one "Other" line | the person needs every line visible at once (then small charts on one shared scale) |
+| Activity by day and hour | grid heatmap, busiest cell marked | bars by hour | sparse data: most cells empty |
+| A small count out of a total ("1 of 64") | unit dots or squares | one number with context | total above a few hundred |
+| Gap between two values per item | diverging bars from a centre; dot pair joined by a line | paired bars | reader must compare sizes, not gaps |
+| Value against a target or limit | bar with threshold line; bullet bar | number with "of target" | no real target exists |
+| Speed or duration compared | bars that grow at their real relative speed, with limit line | bars with limit line | static medium |
+| Two measures, many items | scatter with labelled outliers | table sorted by one measure | fewer than ~8 items |
+| A few places to point at (offices, markets, sources) | dotted world map: land as a grid of dots, the places lit up, numbers printed beside them | list of places with numbers | the places must be compared by size: use bars |
+| A count per place | bubble map (circle size = count), top places labelled; hex-bin map for thousands of points | bars by place, with drill-down | 2-3 places hold nearly everything; circles pile up in one area |
+| A rate per region (%, per person) | shaded region map (choropleth), one colour light to dark; tile-grid map when small regions matter as much as big ones | sorted bars by region | the number is a raw count: big regions will look more important than they are |
+| Routes between places (from -> to) | arc map, thicker arc = more, direction shown by motion or a taper | table of top routes | many routes cross even after keeping the top few |
+| Sources -> stages -> outcomes (who feeds what, e.g. traffic source -> page -> sign-up) | flow diagram (sankey) with numbers on the bands; dots moving along the bands on a product screen, because the motion is the flow | stacked bar per stage | more than ~4 bands per column after folding into Other; print or slides (draw it still) |
+| Links between groups, both ways | chord diagram (up to ~8 groups, the group in focus coloured, the rest grey); network of nodes when the links themselves are the finding | sorted table of the strongest pairs | the reader needs exact figures, or there are many groups |
+| Categories with subcategories, one measure | bars per category that open into their sub-bars on click (see below); as second options when there are many nested parts: zoomable treemap, icicle, sunburst (2-3 levels) | bars per category, sub-parts in the tooltip | no click on the medium (draw the important row open); open rows nested past 2 levels |
+| A year of daily values | calendar heatmap (weeks across, weekdays down), busiest days marked | line by week | exact values matter: print the top days beside it |
+| Groups followed over time (cohorts, retention) | cohort triangle: rows = start period, columns = age, colour = % kept, the % printed in each cell | one line per cohort, top 3 | fewer than ~4 cohorts |
+| Items scored on several measures | heat table: a table whose cells are tinted by value, numbers kept; one tint scale per column when units differ | plain sorted table | the tint adds nothing the sort does not already show |
+| How measures move together | correlation matrix, strong pairs marked, half the square shown | list of the strongest pairs | a lay reader, or more than ~12 measures |
+| Spread of many values | dot swarm (beeswarm: each dot one item); ridgeline for several groups | histogram; box per group | fewer than ~20 values: list them |
+| Steps that add up to a net (start, ups, downs, end) | waterfall: up and down steps in the host's rise and fall colours (green and red when it has none), each step labelled with its signed figure, totals as full bars | table with a total row | many tiny steps: fold them into Other |
+| Tasks with a start and an end | timeline bars (gantt), today marked | table sorted by start | more than ~20 rows: group them |
+| Bare categories, one measure | none needed | focused bars, one colour, sorted | n/a |
+| One value | none | big number with change | n/a |
+
+## Categories that open into subcategories
+
+- When a row has children, put one small arrow left of its label and turn
+  it on open, because one toggle per row is what readers expect.
+- When a row opens, indent the children under it and keep the parent's
+  bar and total in place, because the parent is what its parts are read
+  against.
+- Draw the child bars on the parent's scale, as tints of its colour, so
+  parts stay comparable and clearly belong to it.
+- Animate the opening as a drill-down (`motion-rules.md`): the rows below
+  move down, then the child bars grow, so the eye follows one step at a
+  time.
+- When a parent has many children, show the first few and an "N more"
+  row; past about two levels, open a detail view, because deep nesting
+  is hard to read.
+- Sort each level inside its parent, so opening a row does not reshuffle
+  the list.
+- Keyboard: Right opens, Left closes. On slides or print, draw the
+  important row already open, because rows that open must also work
+  without a mouse.
+
+The question-to-family method comes from the FT Visual Vocabulary and
+data-to-viz.com. Use them when a shape is not in this table.
