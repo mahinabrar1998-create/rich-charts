@@ -1,7 +1,8 @@
 # Form picker: shape of the data -> options to render
 
-Use after writing the job line. "Richer" goes in the option round next to
-"Plain". "Richer loses when" is the early exit.
+Use after writing the job line. The new options come from "Richer"; from
+raw data, or when the Before is not plain, one option is the "Plain" form. "Richer loses when" is the early
+exit.
 
 | Shape of the data | Richer forms | Plain form | Richer loses when |
 |---|---|---|---|
@@ -57,7 +58,7 @@ Use after writing the job line. "Richer" goes in the option round next to
   without a mouse.
 
 The question-to-family method comes from the FT Visual Vocabulary and
-data-to-viz.com. Use them when a shape is not in this table.
+data-to-viz.com. When a shape is not in this table, read `chart-types.md`.
 
 ## Maps use real land shapes
 

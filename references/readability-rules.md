@@ -14,13 +14,10 @@ reads well past a number is fine. Say so in one line.
 | A stacked bar has more than about 4 layers | top 3 + "Other"; the full list goes in the tooltip | thin layers cannot be compared or labelled |
 | A pie or donut has more than about 5 slices | fold into "Other", or move to a stacked bar | small slices look alike |
 | A cluster has more than about 4 bars | try another form (dot pairs for 2 values per item) | the eye loses which bar belongs to which group |
-| There are more than about 4 trend lines | show one bar chart of the items (latest value or total), and put each item's trend line in its tooltip. Other good forms: stacked columns when the lines add up to a total; a time grid (rows = items, colour = value); a start-vs-end slope chart | every item stays readable and its trend is one hover away |
 | Things add up to 100% | prefer a stacked bar or a pie, with the part limits above; blocks or a waffle make a good second option | these are the forms most readers already know for shares |
-| A list is long | top ten plus "N more" | the reader wants the leaders first |
 
 ## Colour
 - Plain bars read best in one colour.
-- Keep the same thing in the same colour on every chart.
 - Use different hues for different kinds, and light-to-dark shades for
   amounts, so the colour means what the reader expects.
 - Pair colour with a label, so the chart still works without colour.
@@ -32,7 +29,7 @@ reads well past a number is fine. Say so in one line.
 - Draw flat (2D).
 - Up to about 10 gridlines; label round steps.
 - Side-by-side charts share one scale so they can be compared.
-- Keep time steps even, and leave a gap where data is missing.
+- Keep time steps even.
 
 ## Labels
 - Label lines and slices directly; use a legend when labels will not fit.

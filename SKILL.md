@@ -39,10 +39,12 @@ and chart the first. One chart per question. There is no Before.
 ## 2. Name the job, then the shape
 
 First find the chart's objective: what the reader decides or checks with
-it. Read its title, the numbers beside it and the page around it. Then
+it. Read its title, the numbers beside it and the page around it (from
+raw data, it is the question picked in step 1). Then
 write one line: *"This chart lets the reader see ___."* Judge every option
 against that objective. Then name the shape
-of the data and look it up in `references/form-picker.md`.
+of the data and look it up in `references/form-picker.md`. When several
+rows fit, take the one that matches the job line.
 
 When the data has no shape beyond bare categories and one measure (no time,
 parts of a whole, stages, pairs of values, target or small count), one
@@ -52,7 +54,8 @@ focused bar chart is the best answer: draw it, say why, and skip the round.
 
 - **Before** is today's chart, redrawn as it looks now.
 - **After A** and **After B** are the two new options. One is a richer form
-  whenever the data has a shape.
+  whenever the data has a shape; the other is a second richer form, or the
+  plain form when the Before is not already plain.
 - From raw data there is no Before: show **Option A** and **Option B**, one of them plain
   (bars, a line, a table), so the person can compare rich against simple.
 - **One chart per option.** When there is a breakdown or a trend per item,
@@ -62,12 +65,13 @@ focused bar chart is the best answer: draw it, say why, and skip the round.
   Style the tooltip from the theme it sits in: the theme's card surface,
   border and text colours (light in a light theme, dark in a dark theme),
   so it looks like part of the product. Draw the open tooltip beside the
-  hovered mark, so the mark stays visible.
+  hovered mark and clear of printed numbers, so both stay visible.
   When the parts are subcategories the reader will want to compare, let
   the category open into its sub-rows on click (`form-picker.md`), because
   a tooltip shows one category at a time; in the picture, draw one row open.
   Use small charts side by side when the person asks to compare shapes.
-- Use real marks, real or realistic numbers, the host's design system and
+- Use real marks, real or realistic numbers, the host's design system
+  (with no host: section 5's colours on a plain white card) and
   the size of the card it will sit in (about 600 px wide when unknown),
   because people choose by seeing the real thing.
 - Think through the hard cases (empty, one item, a tiny share next to a huge
@@ -98,7 +102,7 @@ A richer form earns its place when:
 4. It works without hover on a medium that has none.
 
 When it misses one, fix it once. When it still misses, go with the plainer
-option. Then check it against `references/readability-rules.md`.
+option.
 
 ## 5. Colours tell segments apart
 
@@ -143,8 +147,8 @@ sibling chart, so the reader learns it once.
 Motion makes a chart feel alive when it follows the data: marks growing in
 data order, a mark gliding to its new size when a filter changes, movement
 along a path that means flow, a split that reveals what is inside. On a
-screen, every option has an entrance and a change motion: in the round,
-one line per option says what moves. Build the picked option's motion from
+screen, every new option has an entrance and a change motion: in the
+round, one line in each option's note says what moves. Build the picked option's motion from
 `references/motion-rules.md` (timings, order, easing, when to skip), and
 draw motion frames or a live page when the person asks to see it, because
 each extra frame is another chart to draw. The still state is complete on its own, and
@@ -170,7 +174,7 @@ form, shades, spacing and motion.
   `motion-rules.md` when building motion for a screen;
   `chart-types.md` when the picker has no row; `template-sources.md` when
   the picked form is new to the host.
-- Reply with the picture, the pick and one question.
+- Reply with the job line, the picture, the pick and one question.
 
 ## Code
 

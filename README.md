@@ -61,7 +61,7 @@ It picks the chart form from the shape of your data. Four of the forms it can dr
 
 | It keeps charts | How |
 |---|---|
-| **Readable** | about four colours at most, small parts folded into "Other", numbers printed on the chart |
+| **Readable** | a few clearly different colours, small parts folded into "Other", numbers printed on the chart |
 | **Yours** | follows your own design system when you have one |
 | **Honest** | rises and falls shown with a sign and an arrow, missing data shown as a gap |
 | **Alive** | short motion that follows the data, off when the reader asks for less motion |
