@@ -92,6 +92,7 @@ git -C ~/.claude/skills/rich-charts pull
 
 Badges by [Shields.io](https://github.com/badges/shields). Typing line by
 [readme-typing-svg](https://github.com/DenverCoder1/readme-typing-svg).
+Map dots by [dotted-map](https://github.com/NTag/dotted-map).
 The pictures are plain SVG files in `assets/`.
 
 ## Licence
