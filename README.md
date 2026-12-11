@@ -18,8 +18,10 @@
 You point Claude Code at a dull chart, or at raw data. It shows you a **Before**
 and two **After** options as a picture. You pick one. It builds it.
 
+Here, twelve grey bars become one flow that shows who signs up.
+
 <p align="center">
-  <img src="assets/before-after.svg" alt="A six-layer stacked chart redrawn as top three plus Other, with totals and a tooltip" width="100%">
+  <img src="assets/before-after.svg" alt="Before: twelve grouped bars of visits by source and page. After: a flow diagram from source to page to result, with every number printed" width="100%">
 </p>
 
 ## Install
@@ -51,10 +53,10 @@ It runs only when you type the command.
 
 ## More than bars
 
-It picks the chart form from the shape of your data.
+It picks the chart form from the shape of your data. Four of the forms it can draw (the numbers are made-up examples):
 
 <p align="center">
-  <img src="assets/forms.svg" alt="Dotted map, flow with moving dots, heat map, rows that open into sub-rows" width="100%">
+  <img src="assets/forms.svg" alt="Four complete example charts: a dotted map of customers by city, a heat map of visits by day and hour, a cohort triangle of who stays, and rows that open into sub-rows" width="100%">
 </p>
 
 | It keeps charts | How |
