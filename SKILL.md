@@ -1,10 +1,9 @@
 ---
 name: rich-charts
-description: Redraw a chart, or draw one from raw data, as a Before and two After options shown as a picture. Runs only when typed as /rich-charts.
+description: Redraw a chart as a Before and two After options, or draw one from raw data as two options, shown as a picture. Runs only when typed as /rich-charts.
 disable-model-invocation: true
 license: MIT
 author: Mahin Abrar
-core_max_lines: 175
 ---
 
 # Rich charts: pick the form, show real options, keep it readable
@@ -24,7 +23,7 @@ when a setting changes what you draw and cannot be found.
 |---|---|---|
 | Design system | the host's own | product tokens, an approved mockup, a brand file |
 | Medium | product screen | screen, slide, report, chat. Slides and print have no hover, so everything must be visible |
-| Motion | on, where it shows something | off for print and under reduced-motion |
+| Motion | on, where it shows something | off for slides, print and under reduced-motion |
 | Headline stating the finding | off | on when asked, or when sibling charts on the slide or report carry one |
 | Meaning of colours | the host's | "good" and "bad" colours differ by product, so read them from the host |
 
@@ -51,14 +50,15 @@ focused bar chart is the best answer: draw it, say why, and skip the round.
 
 ## 3. Show the options
 
-- **Before** is today's chart, drawn as it is.
+- **Before** is today's chart, redrawn as it looks now.
 - **After A** and **After B** are the two new options. One is a richer form
   whenever the data has a shape.
-- From raw data there is no Before: show **A** and **B**, one of them plain
+- From raw data there is no Before: show **Option A** and **Option B**, one of them plain
   (bars, a line, a table), so the person can compare rich against simple.
 - **One chart per option.** When there is a breakdown or a trend per item,
   put it in the tooltip of the main chart: the total, then each part with
   its figure and change, or a small trend line. This keeps the card calm.
+  On a slide or print, print the parts beside the chart instead.
   Style the tooltip from the theme it sits in: the theme's card surface,
   border and text colours (light in a light theme, dark in a dark theme),
   so it looks like part of the product. Draw the open tooltip beside the
@@ -73,16 +73,20 @@ focused bar chart is the best answer: draw it, say why, and skip the round.
 - Think through the hard cases (empty, one item, a tiny share next to a huge
   one, many categories) and fold extras into "Other" or "N more".
 - **Show the options as one picture in the chat**, with a tooltip drawn open
-  when it carries the breakdown. The HTML is a working file.
-- Name them Before, After A, After B. Draw each chart the way the product
+  when it carries the breakdown. The HTML is a working file: screenshot it
+  with a browser tool. When nothing here can render it, give the HTML file
+  and two lines on each option, and say so.
+- Name them Before, After A, After B (from raw data: Option A, Option B).
+  Draw each chart the way the product
   would show it, with only its own title. Put your explanation **below**
   the chart, clearly marked as a note (for example "Note: best at ... weak
   at ..."), so it reads as your comment and not as part of the chart.
-  Give your pick (Before may win), and ask.
+  Give your pick (when there is a Before, it may win), and ask.
 
 Go straight to the build when the person named the form, an approved design
-fixes it, or step 2 ended at plain bars or one number. Run the round
-whenever the person asks for it.
+fixes it, or step 2 ended at plain bars or one number. Steps 4 to 8 still
+apply; when a named form breaks a limit, say so in one line and build it.
+Run the round whenever the person asks for it.
 
 ## 4. Five-second check
 
@@ -138,11 +142,12 @@ sibling chart, so the reader learns it once.
 
 Motion makes a chart feel alive when it follows the data: marks growing in
 data order, a mark gliding to its new size when a filter changes, movement
-along a path that means flow, a split that reveals what is inside. Give
-every option an entrance and a change motion, drawn from
-`references/motion-rules.md` (timings, order, easing, when to skip). In
-the picture, show the motion as three small frames (start, middle, end)
-with one line on what moves. The still state is complete on its own, and
+along a path that means flow, a split that reveals what is inside. On a
+screen, every option has an entrance and a change motion: in the round,
+one line per option says what moves. Build the picked option's motion from
+`references/motion-rules.md` (timings, order, easing, when to skip), and
+draw motion frames or a live page when the person asks to see it, because
+each extra frame is another chart to draw. The still state is complete on its own, and
 under reduced-motion the chart shows its final state at once.
 
 ## 8. Trim, then build what was picked
@@ -157,19 +162,21 @@ form, shades, spacing and motion.
 - Do the round yourself; use a helper when the chart's code spans many files.
 - Read the chart's own component and the colour token file.
 - Draw the options as one plain HTML file with inline SVG or CSS.
-- One render, one picture, one look. Light theme in the round; check dark
-  and hover on the picked option.
-- Reference files: `form-picker.md`, `readability-rules.md` and
-  `motion-rules.md` each run;
+- One render, one picture, one look. The host's default theme in the
+  round; check its other theme and hover on the picked option.
+- Reference files, each read only when needed, because each costs time:
+  `form-picker.md` at step 2 unless the form is already fixed;
+  `readability-rules.md` when an option goes past plain bars or a line;
+  `motion-rules.md` when building motion for a screen;
   `chart-types.md` when the picker has no row; `template-sources.md` when
   the picked form is new to the host.
-- A `dataviz` skill, when installed, helps with mark, tooltip and legend
-  details. This skill works without it.
-- Reply with the picture, the small table, the pick and one question.
+- Reply with the picture, the pick and one question.
 
 ## Code
 
 Start from the host's chart library and its existing charts. For a form the
-host has not drawn before, open one example from
-`references/template-sources.md` and redraw it in the host's stack. Check
+host has not drawn before, find its row in
+`references/template-sources.md`, open its example when the web is
+available (else build from the row's description), and redraw it in the
+host's stack. Check
 the licence before copying code, and ask before adding a library.

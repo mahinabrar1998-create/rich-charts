@@ -10,13 +10,13 @@
 </p>
 
 <p align="center">
-  <img alt="Before. After A. After B. You pick." src="https://readme-typing-svg.demolab.com?font=Inter&weight=600&size=22&duration=2600&pause=900&color=8A8A8A&center=true&vCenter=true&width=640&height=40&lines=Show+it+a+dull+chart.;Get+a+Before+and+two+After+options.;Pick+one.+It+builds+it.">
+  <img alt="Show it a dull chart or raw data. See real options. Pick one. It builds it." src="https://readme-typing-svg.demolab.com?font=Inter&weight=600&size=22&duration=2600&pause=900&color=8A8A8A&center=true&vCenter=true&width=640&height=40&lines=Show+it+a+dull+chart%2C+or+raw+data.;See+real+options%2C+drawn+as+a+picture.;Pick+one.+It+builds+it.">
 </p>
 
 ## What it does
 
-You point Claude Code at a dull chart, or at raw data. It shows you a **Before**
-and two **After** options as a picture. You pick one. It builds it.
+You point Claude Code at a dull chart, or at raw data. It draws real options
+and shows them as a picture. You pick one. It builds it.
 
 Here, twelve grey bars become one flow that shows who signs up.
 
@@ -87,13 +87,6 @@ git -C ~/.claude/skills/rich-charts pull
 ```
 
 </details>
-
-## Thanks
-
-Badges by [Shields.io](https://github.com/badges/shields). Typing line by
-[readme-typing-svg](https://github.com/DenverCoder1/readme-typing-svg).
-Map dots by [dotted-map](https://github.com/NTag/dotted-map).
-The pictures are plain SVG files in `assets/`.
 
 ## Licence
 

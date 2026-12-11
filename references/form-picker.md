@@ -10,7 +10,7 @@ Use after writing the job line. "Richer" goes in the option round next to
 | Parts of a whole (adds up to 100%) | stacked bar or pie/donut, top parts + Other, numbers printed; a tooltip or second row for nested parts | one stacked bar + legend | n/a: these are the preferred forms. Blocks sized by share (treemap) only as a second option when there are many nested parts |
 | Parts of a whole over time | stacked columns, top 3 + Other, totals on top | lines, at most 4 | more than 4 layers after folding |
 | Change over time, 1-2 series | line or area with change figure; small multiples on one shared scale | line | series on different units (use aligned small multiples) |
-| Rank changing over time | bump chart; slope chart for two dates | sorted table with change | more than ~8 lines |
+| Rank changing over time | bump chart; slope chart for two dates | sorted table with change | more than ~10 lines |
 | Many series over time (more than about 4 lines) | one bar chart of the items with each trend line in its tooltip; stacked columns top 3 + Other; time grid (rows = items, colour = value); slope chart for start vs end | top 3 lines + one "Other" line | the person needs every line visible at once (then small charts on one shared scale) |
 | Activity by day and hour | grid heatmap, busiest cell marked | bars by hour | sparse data: most cells empty |
 | A small count out of a total ("1 of 64") | unit dots or squares | one number with context | total above a few hundred |
@@ -65,5 +65,6 @@ When a form needs a map, build the land from real map data (the `dotted-map`
 package, or Natural Earth shapes through `react-simple-maps`; see
 `template-sources.md`) and place each point from its latitude and longitude,
 because land drawn by hand comes out as blobs and the reader stops trusting
-the chart. When no map data can be loaded, show the list of places with
-numbers and say why, because a wrong map is worse than no map.
+the chart. When map data is not already in the host and cannot be loaded,
+draw the plain form (the list of places with numbers), say why, and ask
+before adding a map package, because a wrong map is worse than no map.

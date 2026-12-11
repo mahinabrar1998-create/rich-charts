@@ -27,5 +27,5 @@ charts) and on fixed timings versus springs. Follow the host.
 
 ## Showing motion in the option picture
 
-A picture is still, so show the picked option's entrance as three small
-frames (start, middle, end) with one line saying what moves and how long.
+A picture is still, so when the person asks to see the motion, show the
+picked option's entrance as three small frames (start, middle, end) with one line saying what moves and how long.

@@ -2,7 +2,7 @@
 
 Each rule says what to do and why. The numbers are common limits from public
 style guides (UK Government Analysis Function, Urban Institute, Datawrapper,
-data-to-viz, IBM Carbon, WCAG) and from the skill's owner. They are guides:
+data-to-viz, IBM Carbon, WCAG) and from the skill's author. They are guides:
 a host design system with its own numbers comes first, and a chart that
 reads well past a number is fine. Say so in one line.
 
