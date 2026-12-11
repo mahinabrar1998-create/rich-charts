@@ -58,3 +58,12 @@ Use after writing the job line. "Richer" goes in the option round next to
 
 The question-to-family method comes from the FT Visual Vocabulary and
 data-to-viz.com. Use them when a shape is not in this table.
+
+## Maps use real land shapes
+
+When a form needs a map, build the land from real map data (the `dotted-map`
+package, or Natural Earth shapes through `react-simple-maps`; see
+`template-sources.md`) and place each point from its latitude and longitude,
+because land drawn by hand comes out as blobs and the reader stops trusting
+the chart. When no map data can be loaded, show the list of places with
+numbers and say why, because a wrong map is worse than no map.
