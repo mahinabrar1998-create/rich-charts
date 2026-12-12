@@ -136,13 +136,13 @@ sibling chart, so the reader learns it once.
 
 **Colour-blind check.** About 1 man in 12 sees red and green as near-alike.
 Before showing the options, run the colours of each option through
-`scripts/check_colours.py` (give the hex values and `--card` for the
-background). It tests every pair as seen with full vision and with the three
+`scripts/check_colours.py`, for example
+`python scripts/check_colours.py "#D62728" "#2CA02C" --card "#FFFFFF"`. It tests every pair as seen with full vision and with the three
 common kinds of colour blindness.
 
 - **Your own colours fail:** change them until they pass.
 - **The design system's colours fail:** keep them, because the design system
-  wins. Say it once in the option's note, naming the pair ("green and red
+  wins. Say it once, inside the note's "Weak at" part, naming the pair ("green and red
   look alike to red-green colour-blind readers"), and add a second cue that
   needs no colour: a direct label, a different shape, a dash pattern or an
   icon.
