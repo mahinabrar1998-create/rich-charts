@@ -13,7 +13,6 @@ whose licence is unclear, and do not add a library without asking.
 | Beeswarm | one measure, many points | thousands of points | nivo.rocks/swarmplot |
 | Slope | two dates, many items | labels collide | vega.github.io/vega-lite/examples/line_slope.html |
 | Bump | rank over time | over ~10 series | nivo.rocks/bump |
-| Ridgeline | spread per group | few groups, small samples | react-graph-gallery.com/ridgeline |
 | Calendar heatmap | daily values over months | exact values needed | nivo.rocks/calendar |
 | Punch card | weekday x hour activity | sparse data | echarts.apache.org/examples/en/editor.html?c=scatter-punchCard |
 | Streamgraph | many series, share over time | any single value matters | react-graph-gallery.com/streamchart |
@@ -34,7 +33,6 @@ whose licence is unclear, and do not add a library without asking.
 | Dotted world map | a few places to point at | sizes must be compared | github.com/NTag/dotted-map |
 | Bubble map / hex-bin map | count per place / thousands of points | circles pile up / few points | d3-graph-gallery.com/bubblemap.html |
 | Shaded region map (choropleth) | a rate per region | raw counts | d3-graph-gallery.com/choropleth.html |
-| Arc map | routes from -> to | many crossing routes | d3-graph-gallery.com/connectionmap.html |
 | Chord | two-way links between up to ~8 groups | many groups | nivo.rocks/chord |
 | Network | who links to whom | over ~50 nodes | d3-graph-gallery.com/network.html |
 | Bars that open into sub-bars | category -> subcategory, one measure | no click; over 2 levels | table pattern: cloudscape.design/patterns/resource-management/view/table-with-expandable-rows; build the bars on TanStack Table sub-rows |

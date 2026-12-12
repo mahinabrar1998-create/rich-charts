@@ -10,6 +10,6 @@ the notes are our own. Every form here still has to pass the five-second check.
 | Relate two measures | scatter, bubble, connected scatter (ordered over time), heatmap matrix, hex bins (crowded scatter) | bubbles overload fast |
 | Part of a whole | stacked bar, diverging bar (around a midpoint), waffle and icon array (units), treemap, sunburst (nested), marimekko (two nested shares), funnel (stages) | pie and donut up to about 5 slices; gauges for one KPI only |
 | Over time | line, step line (exact change moments), area, stacked area, stream (broad trends only), bump (rank), gantt (tasks), barcode strip (many events) | spline hides jumps; stacked area hides subgroup trends |
-| Spread | histogram, strip and jitter, beeswarm, box, violin, ridgeline (many groups), density | box and violin need an expert reader |
+| Spread | histogram, strip and jitter, beeswarm, box, violin, density | box and violin need an expert reader |
 | Place | choropleth (rates, not raw counts), tile map (equal regions), density map | big regions look more important |
-| Flow and links | sankey (stages), chord (strength between groups), arc, network, flowchart | all crowd quickly: cap nodes, print numbers |
+| Flow and links | sankey (stages), chord (strength between groups), network, flowchart | all crowd quickly: cap nodes, print numbers |
