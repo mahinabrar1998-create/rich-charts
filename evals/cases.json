@@ -1,0 +1,213 @@
+{
+ "what": "Each case describes data. A fresh agent reads SKILL.md and references/form-picker.md and names one chart form per case, without drawing. A case passes when the answer names any form in its expect list.",
+ "cases": [
+  {
+   "id": 1,
+   "data": "Visitors: 12,400 came, 3,100 signed up, 1,450 used the product, 380 paid. The team wants to see where people leave.",
+   "expect": [
+    "banded funnel"
+   ]
+  },
+  {
+   "id": 2,
+   "data": "Applicants go through applied, screened, interviewed, offered. The offered stage is split into accepted, declined and waiting.",
+   "expect": [
+    "banded funnel with a stacked last band",
+    "flow"
+   ]
+  },
+  {
+   "id": 3,
+   "data": "Budget for one year split across 4 teams, adding up to 100%.",
+   "expect": [
+    "stacked bar",
+    "pie",
+    "donut",
+    "blocks",
+    "waffle"
+   ]
+  },
+  {
+   "id": 4,
+   "data": "Share of revenue from 3 product lines, each month for 12 months.",
+   "expect": [
+    "stacked columns"
+   ]
+  },
+  {
+   "id": 5,
+   "data": "Weekly active users for the last 26 weeks, one series.",
+   "expect": [
+    "line",
+    "area"
+   ]
+  },
+  {
+   "id": 6,
+   "data": "Five competitors ranked 1 to 5 on market share, each month for six months. The reader cares who overtook whom.",
+   "expect": [
+    "bump chart"
+   ]
+  },
+  {
+   "id": 7,
+   "data": "Sales of five regions in 2025 and in 2026, two dates only.",
+   "expect": [
+    "slope chart",
+    "dot pairs",
+    "dumbbell"
+   ]
+  },
+  {
+   "id": 8,
+   "data": "Monthly signups for 12 countries over 2 years, as lines.",
+   "expect": [
+    "one bar chart or small multiples",
+    "small multiples",
+    "highlight one line"
+   ]
+  },
+  {
+   "id": 9,
+   "data": "Support tickets counted by weekday and hour of day.",
+   "expect": [
+    "grid heatmap"
+   ]
+  },
+  {
+   "id": 10,
+   "data": "5 of 64 stores are out of stock.",
+   "expect": [
+    "unit dots or squares",
+    "unit squares",
+    "unit dots",
+    "waffle"
+   ]
+  },
+  {
+   "id": 11,
+   "data": "Net score per feature: some above zero, some below.",
+   "expect": [
+    "diverging bars"
+   ]
+  },
+  {
+   "id": 12,
+   "data": "Four KPIs, each with an actual value and a plan value.",
+   "expect": [
+    "bullet bars",
+    "bar with threshold line"
+   ]
+  },
+  {
+   "id": 13,
+   "data": "Ad spend and sales for 40 campaigns; two look unusual.",
+   "expect": [
+    "scatter with labelled outliers",
+    "scatter"
+   ]
+  },
+  {
+   "id": 14,
+   "data": "Customer counts for 30 cities around the world.",
+   "expect": [
+    "bubble map"
+   ]
+  },
+  {
+   "id": 15,
+   "data": "Unemployment rate for each of 50 states.",
+   "expect": [
+    "shaded region map",
+    "choropleth"
+   ]
+  },
+  {
+   "id": 16,
+   "data": "Traffic from 4 sources lands on 3 pages and ends in bought or left.",
+   "expect": [
+    "flow",
+    "sankey",
+    "ribbon flow"
+   ]
+  },
+  {
+   "id": 17,
+   "data": "Messages sent between 5 teams, in both directions, per week.",
+   "expect": [
+    "chord diagram"
+   ]
+  },
+  {
+   "id": 18,
+   "data": "Revenue for 3 product lines, each with 2 or 3 products.",
+   "expect": [
+    "treemap",
+    "sunburst",
+    "icicle",
+    "bars per category that open"
+   ]
+  },
+  {
+   "id": 19,
+   "data": "Orders per day for the whole of 2026.",
+   "expect": [
+    "calendar heatmap"
+   ]
+  },
+  {
+   "id": 20,
+   "data": "Customers grouped by signup month; share still active after 1 to 6 months.",
+   "expect": [
+    "cohort triangle"
+   ]
+  },
+  {
+   "id": 21,
+   "data": "Five vendors scored out of 10 on speed, price, support and ease.",
+   "expect": [
+    "heat table"
+   ]
+  },
+  {
+   "id": 22,
+   "data": "Time to solve for 300 support tickets; a few are very slow.",
+   "expect": [
+    "dot swarm",
+    "beeswarm",
+    "histogram"
+   ]
+  },
+  {
+   "id": 23,
+   "data": "Revenue started at 120k; new sales added 45k, upsell 20k, churn took 30k, downgrades 10k; it ended at 145k.",
+   "expect": [
+    "waterfall"
+   ]
+  },
+  {
+   "id": 24,
+   "data": "Five project tasks, each with a start week and an end week.",
+   "expect": [
+    "timeline bars",
+    "gantt"
+   ]
+  },
+  {
+   "id": 25,
+   "data": "Number of orders for each of 6 product categories, nothing else.",
+   "expect": [
+    "focused bars",
+    "plain bars",
+    "bars"
+   ]
+  },
+  {
+   "id": 26,
+   "data": "Total revenue this month: 84,200, up 6% on last month.",
+   "expect": [
+    "big number"
+   ]
+  }
+ ]
+}

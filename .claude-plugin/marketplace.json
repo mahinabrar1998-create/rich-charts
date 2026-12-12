@@ -1,0 +1,11 @@
+{
+  "name": "rich-charts",
+  "owner": { "name": "Mahin Abrar" },
+  "plugins": [
+    {
+      "name": "rich-charts",
+      "source": "./",
+      "description": "Redraw a dull chart as a Before and two After options, or draw one from raw data, shown as a picture to pick from."
+    }
+  ]
+}

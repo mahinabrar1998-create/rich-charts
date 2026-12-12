@@ -21,15 +21,24 @@ reads well past a number is fine. Say so in one line.
 - Use different hues for different kinds, and light-to-dark shades for
   amounts, so the colour means what the reader expects.
 - Pair colour with a label, so the chart still works without colour.
+- Amounts with a real middle (zero, a target, an average) get a two-ended
+  scale: one colour each side, pale at the middle. Other amounts get one
+  colour from light to dark, because a rainbow has no order.
+- Use calm colours for large fills and keep the strongest colour for the one
+  thing to notice. Charts sit on a white or near-white card, or the host's
+  dark one.
 
 ## Axes
 - Start bars and filled areas at zero, because their length is the value.
 - A line chart may crop its axis; mark the break.
-- Give each measure its own chart; share one chart for two scales when asked.
+- Give each measure its own chart; share one chart for two scales when asked,
+  and then colour each axis like its series, because where two scales cross
+  means nothing.
 - Draw flat (2D).
 - Up to about 10 gridlines; label round steps.
 - Side-by-side charts share one scale so they can be compared.
-- Keep time steps even.
+- Keep time steps even. Tick on round dates (month starts), and print the
+  year when the data spans more than one.
 
 ## Labels
 - Label lines and slices directly; use a legend when labels will not fit.
@@ -41,3 +50,5 @@ reads well past a number is fine. Say so in one line.
 ## Easy to see
 - Marks against the background: contrast about 3 to 1.
 - Text: contrast about 4.5 to 1.
+- Crowded dots: make them see-through and draw small ones on top of big
+  ones, so none is hidden.

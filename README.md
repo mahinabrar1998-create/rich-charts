@@ -26,6 +26,16 @@ Here, twelve grey bars become one flow that shows who signs up.
 
 ## Install
 
+As a plugin, inside Claude Code (version 2.1.275 or later):
+
+```
+/plugin install rich-charts --marketplace mahinabrar1998-create/rich-charts
+```
+
+Installed this way, the command is `/rich-charts:rich-charts`.
+
+Or as a plain skill, where the command is `/rich-charts`. Use one way, not both.
+
 Mac or Linux:
 
 ```bash
@@ -87,6 +97,31 @@ git -C ~/.claude/skills/rich-charts pull
 ```
 
 </details>
+
+## Gallery
+
+Forms it can draw, in the colours it uses when your product has none of its own (the numbers are made-up examples):
+
+<p align="center">
+  <img src="assets/gallery-1.png" alt="Rank lines, slope chart, unit squares, diverging bars, dot pairs and bullet bars" width="100%">
+  <img src="assets/gallery-2.png" alt="Waterfall, heat table, treemap, scatter, timeline bars and dot swarm" width="100%">
+  <img src="assets/gallery-3.png" alt="Calendar heat map, chord, sunburst and correlation matrix" width="100%">
+  <img src="assets/gallery-4.png" alt="Banded funnel and bubble map" width="100%">
+</p>
+
+## Colour-blind check
+
+About 1 man in 12 sees red and green as near-alike. The skill runs every option's colours through a small script that tests each pair as seen with full vision and with the three common kinds of colour blindness. When your design system's own colours fail, it keeps them, tells you which pair, and adds a label, shape or dash so the chart still reads.
+
+Run it yourself (Python 3, nothing to install):
+
+```bash
+python scripts/check_colours.py "#D62728" "#2CA02C" --card "#FFFFFF"
+```
+
+## Tests
+
+`evals/cases.json` holds 26 short data descriptions, each with the chart form the picker should land on. See [`evals/README.md`](evals/README.md).
 
 ## Licence
 

@@ -116,14 +116,14 @@ option.
 
 Where the colours come from, in this order:
 
-1. **The design system has chart colour rules:** follow them. When they give
-   two segments near-alike colours, say so once and offer a clearer pair.
+1. **The design system has chart colour rules:** follow them.
 2. **A design system without chart colour rules:** use its colours and pick
    the most distinct ones (for example brand colour against grey).
 3. **No design system:** pick distinct colours yourself. A safe set that
    also works for colour-blind readers: blue `#0072B2`, orange `#E69F00`,
    green `#009E73`, pink `#CC79A7`, sky `#56B4E9`, red-orange `#D55E00`,
-   grey `#999999` for "Other".
+   grey `#5F5F5F` for "Other". Orange and sky are light on white,
+   so give them a label or a darker outline.
 
 Look for a design system first: a tokens or theme file, CSS variables, a
 brand file, the colours of charts already on the page.
@@ -133,6 +133,19 @@ different at a glance: a different hue, or a big light-dark gap. Check each
 pair that touches, and each segment against the card. Parts inside one group
 can be tints of the group's colour. A series keeps its colour on every
 sibling chart, so the reader learns it once.
+
+**Colour-blind check.** About 1 man in 12 sees red and green as near-alike.
+Before showing the options, run the colours of each option through
+`scripts/check_colours.py` (give the hex values and `--card` for the
+background). It tests every pair as seen with full vision and with the three
+common kinds of colour blindness.
+
+- **Your own colours fail:** change them until they pass.
+- **The design system's colours fail:** keep them, because the design system
+  wins. Say it once in the option's note, naming the pair ("green and red
+  look alike to red-green colour-blind readers"), and add a second cue that
+  needs no colour: a direct label, a different shape, a dash pattern or an
+  icon.
 
 ## 6. Honesty
 
@@ -148,6 +161,15 @@ sibling chart, so the reader learns it once.
   direction and swap the colours. The sign and arrow carry the meaning, so
   it still reads without colour.
 - Give a known threshold a labelled line.
+- Print the unit and the time window on the chart ("orders per week, Jan to
+  Jun 2026"), so a figure is never read against the wrong base.
+- Show the whole period you have. When you show less, say why on the chart.
+- An average or a percent says how many it stands on ("of 240 orders").
+- Give a spike, a drop or a record a short note saying what happened, when
+  it is known.
+- Circles are sized by area, so a value twice as big covers twice the space.
+- When one trend line covers several groups, check the groups one by one: if
+  they move the other way, show them apart.
 - For one value, print the number.
 
 ## 7. Motion shows something
