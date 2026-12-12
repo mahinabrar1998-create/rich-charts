@@ -63,7 +63,10 @@ focused bar chart is the best answer: draw it, say why, and skip the round.
   form exists, show one After, because a weak second option wastes the
   person's time.
 - From raw data there is no Before: show **Option A** and **Option B**, one of them plain
-  (bars, a line, a table), so the person can compare rich against simple.
+  (bars or a line), so the person can compare rich against simple. The plain
+  option is still a picture: a bare table is an option only when the person
+  asks for a table. Where the picker's plain form is a table, give its key
+  column a small bar in each row.
 - **One chart per option.** When there is a breakdown or a trend per item,
   put it in the tooltip of the main chart: the total, then each part with
   its figure and change, or a small trend line. This keeps the card calm.

@@ -16,6 +16,6 @@
 - Funnels are stacked bands. The note under each option has three parts.
 - Calendar heat map, chord, sunburst and correlation matrix have drawing
   rules. Ridgeline and arc map are removed.
-- Three new forms: bars + line in two bands, Venn, scatter with a trend
+- Three new forms: bars + line on two axes, Venn, scatter with a trend
   line.
 - A gallery of the forms and a test set for the form picker.

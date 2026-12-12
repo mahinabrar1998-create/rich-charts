@@ -213,7 +213,7 @@
    "id": 27,
    "data": "Revenue in dollars and profit margin in percent, each month for six months.",
    "expect": [
-    "bars + line in two bands",
+    "bars + line on one chart with two axes",
     "bars + line"
    ]
   },

@@ -31,9 +31,14 @@ reads well past a number is fine. Say so in one line.
 ## Axes
 - Start bars and filled areas at zero, because their length is the value.
 - A line chart may crop its axis; mark the break.
-- Give each measure its own chart; share one chart for two scales when asked,
-  and then colour each axis like its series, because where two scales cross
-  means nothing.
+- Two measures with different units over the same dates share one chart with
+  two axes: the first measure on the left (primary) axis, the second on the
+  right (secondary) axis. Colour each axis and its title like its series and
+  print the figure on every mark, because where the two scales cross means
+  nothing. Measures that share a unit share one axis.
+- Write an axis title vertically at the far edge of its side, centred on the
+  axis: the left title at the very left of the chart, reading bottom to top;
+  the right title at the very right. Never a small flat label above the axis.
 - Draw flat (2D).
 - Up to about 10 gridlines; label round steps.
 - Side-by-side charts share one scale so they can be compared.
