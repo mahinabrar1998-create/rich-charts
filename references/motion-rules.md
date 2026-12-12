@@ -20,12 +20,12 @@ no source; use judgment. The host's own motion tokens come first.
 | The motion is the data (flow along a path) | It can keep going, slowly; if it runs past 5 s give a pause control | WCAG 2.2.2 |
 | Reduced-motion is on, print, or a repeat view of the same chart | Show the final state at once | WCAG 2.3.3; motion adds nothing there |
 | More than a few hundred marks | Animate the group as one (fade or wipe), or draw on canvas | Per-mark motion slows down |
-| Any motion | Move with transform and opacity; the still state is complete on its own | Smooth, and the chart works without motion |
+| Any motion | Move with transform and opacity | Smooth on slow machines |
 
 Experts differ on the ceiling (500 ms for tools, about 1 s for story
 charts) and on fixed timings versus springs. Follow the host.
 
 ## Showing motion in the option picture
 
-A picture is still, so show the picked option's entrance as three small
-frames (start, middle, end) with one line saying what moves and how long.
+A picture is still, so when the person asks to see the motion, show the
+picked option's entrance as three small frames (start, middle, end) with one line saying what moves and how long.
