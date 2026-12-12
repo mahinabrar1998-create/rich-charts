@@ -162,7 +162,8 @@ common kinds of colour blindness.
   it still reads without colour.
 - Give a known threshold a labelled line.
 - Print the unit and the time window on the chart ("orders per week, Jan to
-  Jun 2026"), so a figure is never read against the wrong base.
+  Jun 2026"), so a figure is never read against the wrong base. When the data
+  names no dates or no year, print what it does give and never invent one.
 - Show the whole period you have. When you show less, say why on the chart.
 - An average or a percent says how many it stands on ("of 240 orders").
 - Give a spike, a drop or a record a short note saying what happened, when
