@@ -1,6 +1,6 @@
 # Changes
 
-## 1.0.0 (not yet released)
+## 1.0.0 (2026-12-11)
 
 - Install as a Claude Code plugin with one command.
 - Colour-blind check: a script tests every colour pair as seen with full
