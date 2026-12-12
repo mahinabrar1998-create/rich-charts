@@ -8,9 +8,13 @@
   system's colours are kept; the clash is named and a second cue is added.
 - The default grey is darker, so it no longer looks like the pink to
   green-weak readers.
-- New honesty rules: unit and time window on the chart, the whole period
-  shown, the count behind an average, a note on a spike or drop, circles
-  sized by area, groups checked behind one trend line.
+- New honesty rules: the unit and time window show through the chart's own
+  parts, the whole period is shown, the count sits behind an average,
+  circles are sized by area, groups are checked behind one trend line.
+- Few words on a card: a title and no subheading, the figures, and at most
+  one marked point. No sentences on the chart; extra facts go in the note.
+- The plain option is always a drawn chart, never a bare table.
+- Axis titles are written vertically at the far edge of their side.
 - New readability rules: two-ended colour scales, calm fills, axis colours
   on a two-scale chart, round date ticks, see-through crowded dots.
 - Funnels are stacked bands. The note under each option has three parts.
