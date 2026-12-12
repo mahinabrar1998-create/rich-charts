@@ -38,7 +38,7 @@ reads well past a number is fine. Say so in one line.
   nothing. Measures that share a unit share one axis.
 - Write an axis title vertically at the far edge of its side, centred on the
   axis: the left title at the very left of the chart, reading bottom to top;
-  the right title at the very right. Never a small flat label above the axis.
+  the right title at the very right, reading top to bottom. Never a small flat label above the axis.
 - Draw flat (2D).
 - Up to about 10 gridlines; label round steps.
 - Side-by-side charts share one scale so they can be compared.
