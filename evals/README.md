@@ -1,6 +1,6 @@
 # Form picker test set
 
-`cases.json` holds 26 short data descriptions. Each has the chart form the
+`cases.json` holds 29 short data descriptions. Each has the chart form the
 picker should land on. Two cases (25 and 26) are there to check that the
 plain form wins when the data has no shape.
 

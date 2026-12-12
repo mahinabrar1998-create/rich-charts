@@ -107,6 +107,7 @@ Forms it can draw, in the colours it uses when your product has none of its own 
   <img src="assets/gallery-2.png" alt="Waterfall, heat table, treemap, scatter, timeline bars and dot swarm" width="100%">
   <img src="assets/gallery-3.png" alt="Calendar heat map, chord, sunburst and correlation matrix" width="100%">
   <img src="assets/gallery-4.png" alt="Banded funnel and bubble map" width="100%">
+  <img src="assets/gallery-5.png" alt="Bars and line in two bands, a Venn of two groups, and a scatter with a trend line" width="100%">
 </p>
 
 ## Colour-blind check
@@ -121,7 +122,7 @@ python scripts/check_colours.py "#D62728" "#2CA02C" --card "#FFFFFF"
 
 ## Tests
 
-`evals/cases.json` holds 26 short data descriptions, each with the chart form the picker should land on. See [`evals/README.md`](evals/README.md).
+`evals/cases.json` holds 29 short data descriptions, each with the chart form the picker should land on. See [`evals/README.md`](evals/README.md).
 
 ## Licence
 

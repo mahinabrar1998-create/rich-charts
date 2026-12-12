@@ -208,6 +208,29 @@
    "expect": [
     "big number"
    ]
+  },
+  {
+   "id": 27,
+   "data": "Revenue in dollars and profit margin in percent, each month for six months.",
+   "expect": [
+    "bars + line in two bands",
+    "bars + line"
+   ]
+  },
+  {
+   "id": 28,
+   "data": "1,650 customers use email, 1,270 use the app, 410 use both.",
+   "expect": [
+    "Venn"
+   ]
+  },
+  {
+   "id": 29,
+   "data": "Training hours and test score for 34 people; the team asks whether more training goes with a higher score.",
+   "expect": [
+    "scatter with a trend line",
+    "scatter"
+   ]
   }
  ]
 }
