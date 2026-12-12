@@ -33,12 +33,12 @@ whose licence is unclear, and do not add a library without asking.
 | Dotted world map | a few places to point at | sizes must be compared | github.com/NTag/dotted-map |
 | Bubble map / hex-bin map | count per place / thousands of points | circles pile up / few points | d3-graph-gallery.com/bubblemap.html |
 | Shaded region map (choropleth) | a rate per region | raw counts | d3-graph-gallery.com/choropleth.html |
-| Chord | two-way links between up to ~8 groups | many groups | nivo.rocks/chord |
+| Chord | two-way links between up to ~6 groups | many groups | nivo.rocks/chord |
 | Network | who links to whom | over ~50 nodes | d3-graph-gallery.com/network.html |
 | Bars that open into sub-bars | category -> subcategory, one measure | no click; over 2 levels | table pattern: cloudscape.design/patterns/resource-management/view/table-with-expandable-rows; build the bars on TanStack Table sub-rows |
 | Zoomable treemap | many nested parts | precise comparison | echarts.apache.org/examples/en/editor.html?c=treemap-drill-down |
 | Icicle | 2-4 levels | very many leaves | nivo.rocks/icicle |
-| Sunburst | 2-3 levels | outer ring labels get small | echarts.apache.org/examples/en/editor.html?c=sunburst-drink |
+| Sunburst | 2 levels | outer ring labels get small | echarts.apache.org/examples/en/editor.html?c=sunburst-drink |
 | Cohort triangle | retention by start period | few cohorts | build from a heatmap (nivo.rocks/heatmap) |
 | Heat table | items x measures, numbers kept | mixed units on one tint scale | nivo.rocks/heatmap |
 | Correlation matrix | measure x measure | lay readers | d3-graph-gallery.com/correlogram.html |

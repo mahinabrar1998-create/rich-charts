@@ -68,9 +68,9 @@ focused bar chart is the best answer: draw it, say why, and skip the round.
   asks for a table. Where the picker's plain form is a table, give its key
   column a small bar in each row.
 - **Few words on the card.** A card carries a title, no subheading,
-  axis titles and a key where the form has them, the figure on each mark with a
-  one or two word name, and at most one marked point (the lowest, the
-  highest or the odd one) of three words or fewer. No sentences, no
+  axis titles and a key where the form has them, the figure on each mark (on a scatter, only the marked point) with a
+  short name, and at most one marked point (the lowest, the
+  highest or the odd one) of three words or fewer; a trend line's slope label does not count. No sentences, no
   findings, no worked-out percentages and no "read as" lines on the card.
   A fact that changes how the numbers are read goes in the option's note or
   the tooltip, in a few words; leave the rest out.
@@ -100,7 +100,8 @@ focused bar chart is the best answer: draw it, say why, and skip the round.
   Draw each chart the way the product
   would show it, with only its own title. **Below** each new option put a
   short note headed "Note:" with three parts and nothing else: "Best at
-  ...", "Weak at ...", "Motion: ...". What a colour or mark means goes
+  ...", "Weak at ...", "Motion: ...". A fact moved off the card goes inside
+  "Weak at", in a few words. What a colour or mark means goes
   inside the chart as a legend or label, because the chart must stand on
   its own and the note is only your comment.
   Give your pick (when there is a Before, it may win), and ask.
@@ -159,7 +160,8 @@ common kinds of colour blindness.
 
 ## 6. Honesty
 
-- Compare like with like: same unit, time base and scale.
+- Compare like with like: same unit, time base and scale. The one exception
+  is two units on two axes, each axis coloured like its series.
 - The chart and any number beside it agree.
 - Show missing data as a gap or "No data", so it is not read as zero.
 - Use percent for shares; with a base under 10, the count ("1 of 3") is clearer.
