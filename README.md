@@ -18,7 +18,7 @@
 You point Claude Code at a dull chart, or at raw data. It draws real options
 and shows them as a picture. You pick one. It builds it.
 
-Here, twelve bars become one flow that shows who signs up.
+Here, twelve grey bars become one flow that shows who signs up.
 
 <p align="center">
   <img src="assets/before-after.svg" alt="Before: twelve grouped bars of visits by source and page. After: a flow diagram from source to page to result, with every number printed" width="100%">
