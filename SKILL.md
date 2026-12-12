@@ -68,7 +68,7 @@ focused bar chart is the best answer: draw it, say why, and skip the round.
   asks for a table. Where the picker's plain form is a table, give its key
   column a small bar in each row.
 - **Few words on the card.** A card carries a title, one short line for the
-  unit and time window, axis titles, a key, the figure on each mark with a
+  unit and time window, axis titles and a key where the form has them, the figure on each mark with a
   one or two word name, and at most one marked point (the lowest, the
   highest or the odd one) of three words or fewer. No sentences, no
   findings, no worked-out percentages and no "read as" lines on the card.
