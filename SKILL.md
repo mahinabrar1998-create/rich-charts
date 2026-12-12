@@ -67,6 +67,13 @@ focused bar chart is the best answer: draw it, say why, and skip the round.
   option is still a picture: a bare table is an option only when the person
   asks for a table. Where the picker's plain form is a table, give its key
   column a small bar in each row.
+- **Few words on the card.** A card carries a title, one short line for the
+  unit and time window, axis titles, a key, the figure on each mark with a
+  one or two word name, and at most one marked point (the lowest, the
+  highest or the odd one) of three words or fewer. No sentences, no
+  findings, no worked-out percentages and no "read as" lines on the card.
+  A fact that changes how the numbers are read goes in the option's note or
+  the tooltip, in a few words; leave the rest out.
 - **One chart per option.** When there is a breakdown or a trend per item,
   put it in the tooltip of the main chart: the total, then each part with
   its figure and change, or a small trend line. This keeps the card calm.
@@ -166,11 +173,13 @@ common kinds of colour blindness.
 - Give a known threshold a labelled line.
 - Print the unit and the time window on the chart ("orders per week, Jan to
   Jun 2026"), so a figure is never read against the wrong base. When the data
-  names no dates or no year, print what it does give and never invent one.
-- Show the whole period you have. When you show less, say why on the chart.
-- An average or a percent says how many it stands on ("of 240 orders").
-- Give a spike, a drop or a record a short note saying what happened, when
-  it is known.
+  names no dates or no year, print what it does give, never invent one, and
+  do not write that dates are missing.
+- Show the whole period you have. When you show less, say why in the note.
+- An average or a percent says how many it stands on ("of 240 orders"), in
+  the unit line or the tooltip.
+- A spike, a drop or a record may be the card's one marked point ("17%,
+  lowest"); what caused it goes in the tooltip.
 - Circles are sized by area, so a value twice as big covers twice the space.
 - When one trend line covers several groups, check the groups one by one: if
   they move the other way, show them apart.
