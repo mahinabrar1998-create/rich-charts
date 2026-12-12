@@ -3,14 +3,14 @@
 </p>
 
 <p align="center">
-  <a href="LICENSE"><img alt="MIT licence" src="https://img.shields.io/badge/licence-MIT-111111?style=flat-square&labelColor=555555"></a>
-  <img alt="Claude Code skill" src="https://img.shields.io/badge/Claude%20Code-skill-111111?style=flat-square&labelColor=555555">
-  <img alt="Install in one line" src="https://img.shields.io/badge/install-one%20line-111111?style=flat-square&labelColor=555555">
-  <a href="https://github.com/mahinabrar1998-create/rich-charts/stargazers"><img alt="Stars" src="https://img.shields.io/github/stars/mahinabrar1998-create/rich-charts?style=flat-square&color=111111&labelColor=555555"></a>
+  <a href="LICENSE"><img alt="MIT licence" src="https://img.shields.io/badge/licence-MIT-0072B2?style=flat-square&labelColor=14212B"></a>
+  <img alt="Claude Code skill" src="https://img.shields.io/badge/Claude%20Code-skill-0072B2?style=flat-square&labelColor=14212B">
+  <img alt="Install in one line" src="https://img.shields.io/badge/install-one%20line-0072B2?style=flat-square&labelColor=14212B">
+  <a href="https://github.com/mahinabrar1998-create/rich-charts/stargazers"><img alt="Stars" src="https://img.shields.io/github/stars/mahinabrar1998-create/rich-charts?style=flat-square&color=0072B2&labelColor=14212B"></a>
 </p>
 
 <p align="center">
-  <img alt="Show it a dull chart or raw data. See real options. Pick one. It builds it." src="https://readme-typing-svg.demolab.com?font=Inter&weight=600&size=22&duration=2600&pause=900&color=8A8A8A&center=true&vCenter=true&width=640&height=40&lines=Show+it+a+dull+chart%2C+or+raw+data.;See+real+options%2C+drawn+as+a+picture.;Pick+one.+It+builds+it.">
+  <img alt="Show it a dull chart or raw data. See real options. Pick one. It builds it." src="https://readme-typing-svg.demolab.com?font=Inter&weight=600&size=22&duration=2600&pause=900&color=0072B2&center=true&vCenter=true&width=640&height=40&lines=Show+it+a+dull+chart%2C+or+raw+data.;See+real+options%2C+drawn+as+a+picture.;Pick+one.+It+builds+it.">
 </p>
 
 ## What it does
