@@ -1,6 +1,6 @@
 {
   "name": "rich-charts",
-  "version": "1.0.0",
+  "version": "1.1.2",
   "description": "Redraw a dull chart as a Before and two After options, or draw one from raw data, shown as a picture to pick from.",
   "license": "MIT",
   "repository": "https://github.com/mahinabrar1998-create/rich-charts",
