@@ -90,7 +90,7 @@ Every map, dotted or not, is drawn the same way, so the places stand out
 and the land stays in the background:
 
 - **Quiet land.** A dotted map draws land as small dots on a straight
-  square grid, in the palest tint of the card. A region map draws flat pale
+  square grid, in a soft tint that still shows clearly on the card. A region map draws flat pale
   shapes. No borders, frame, grid lines or sea colour.
 - **Solid circles.** Each place is one filled circle in the strongest
   colour, its area following the count. No see-through fill, no ring, no
