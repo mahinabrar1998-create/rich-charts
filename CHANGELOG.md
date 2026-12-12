@@ -1,6 +1,6 @@
 # Changes
 
-## 1.0.0 (not yet released)
+## 1.1.2 (2026-12-11)
 
 - Install as a Claude Code plugin with one command.
 - Colour-blind check: a script tests every colour pair as seen with full
@@ -22,4 +22,6 @@
   rules. Ridgeline and arc map are removed.
 - Three new forms: bars + line on two axes, Venn, scatter with a trend
   line.
+- One look for every map: quiet land, solid circles with the number
+  inside, only the top few places named, no size key.
 - A gallery of the forms and a test set for the form picker.

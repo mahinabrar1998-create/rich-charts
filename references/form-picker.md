@@ -21,9 +21,9 @@ exit.
 | Two measures, many items | scatter with the one oddest point named; when the two move together add one straight best-fit (least-squares) trend line with its slope as one short label beside it ("+6 points per 10 hours"); the number of items goes in an axis title, and an odd item that shifts the line a lot goes in the note | bars of the average in 3 or 4 groups of equal count, with the count in each group | fewer than ~8 items |
 | Two measures with different units over the same dates (e.g. revenue in $ and margin in %) | bars + line on one chart with two axes: bars on the left (primary) axis, the line on the right (secondary) axis, each axis and its vertical title coloured like its series, the two scales set so the line runs above the bar tops and does not cut through them, the figure printed on every bar and point, a key naming both, the highest or lowest point that matters to the job marked and labelled | bars for the first measure with the second printed under each bar | both measures share a unit (then one chart, one scale) |
 | Overlap between 2 or 3 groups (who is in both) | Venn: circle area follows each group's total and the overlap follows its count, both circles in pale see-through tints with a darker outline so the overlap looks like the two tints mixed and never a third strong colour (run the colour check on the outlines, not the tints), the count printed in every region with a one or two word name, each group named with its total outside its circle, and no other words on the card (when the data does not say whether a total includes the overlap, say how you read it in the note) | one split bar on one scale: the first group's span and the second group's span drawn in the same two pale tints so they overlap in the middle, the count in each of the three parts, each group named with its total beside its span; no bar gets a highlight colour | 4 or more groups (then bars per combination) |
-| A few places to point at (offices, markets, sources) | dotted world map: land as a grid of dots, the places lit up, numbers printed beside them | bars by place | the places must be compared by size: use bars |
-| A count per place | bubble map (circle area = count), top places labelled; hex-bin map for thousands of points | bars by place, with drill-down | 2-3 places hold nearly everything; circles pile up in one area |
-| A rate per region (%, per person) | shaded region map (choropleth), one colour light to dark; tile-grid map when small regions matter as much as big ones | sorted bars by region | the number is a raw count: big regions will look more important than they are |
+| A few places to point at (offices, markets, sources) | dotted world map, drawn to the map standard below | bars by place | the places must be compared by size: use bars |
+| A count per place | bubble map (circle area = count), drawn to the map standard below; hex-bin map for thousands of points | bars by place, with drill-down | 2-3 places hold nearly everything; circles pile up in one area |
+| A rate per region (%, per person) | shaded region map (choropleth), one colour light to dark, drawn to the map standard below; tile-grid map when small regions matter as much as big ones | sorted bars by region | the number is a raw count: big regions will look more important than they are |
 | Sources -> stages -> outcomes (who feeds what, e.g. traffic source -> page -> sign-up) | flow diagram (sankey) with numbers on the bands; dots moving along the bands on a product screen, because the motion is the flow | stacked bar per stage | more than ~4 bands per column after folding into Other; print or slides (draw it still) |
 | Links between groups, both ways | chord diagram (up to ~6 groups, the group in focus coloured and its ribbons labelled with their figures, the rest pale grey, each group named with its total outside the ring); network of nodes when the links themselves are the finding | sorted bars of the strongest pairs | the reader needs exact figures, or there are many groups |
 | Categories with subcategories, one measure | bars per category that open into their sub-bars on click (see below); as second options when there are many nested parts: zoomable treemap, icicle, sunburst (2 levels, at most ~8 outer slices, each label outside its slice with a figure, the total in the centre) | bars per category, sub-parts in the tooltip | no click on the medium (draw the important row open); open rows nested past 2 levels |
@@ -83,3 +83,27 @@ because land drawn by hand comes out as blobs and the reader stops trusting
 the chart. When map data is not already in the host and cannot be loaded,
 draw the plain form (bars by place), say why, and ask
 before adding a map package, because a wrong map is worse than no map.
+
+## One look for every map
+
+Every map, dotted or not, is drawn the same way, so the places stand out
+and the land stays in the background:
+
+- **Quiet land.** A dotted map draws land as small dots on a straight
+  square grid, in a soft tint that still shows clearly on the card. A region map draws flat pale
+  shapes. No borders, frame, grid lines or sea colour.
+- **Solid circles.** Each place is one filled circle in the strongest
+  colour, its area following the count. No see-through fill, no ring, no
+  centre dot. Draw the biggest first and give each a thin edge in the card
+  colour, so circles that touch stay apart.
+- **The number goes inside.** Print the figure in the circle when it fits,
+  with the place name in bold beside it. When the circle is too small,
+  print name and figure together beside it.
+- **Name only the top few.** About three to five places get words. The
+  rest are plain small dots, never smaller than can be seen. The full list
+  goes in a tooltip or a table under the map.
+- **No size key.** The printed figures do that job.
+- **Full width.** The map spans the card from edge to edge.
+
+A shaded region map keeps the quiet land, the one colour, the top regions
+named with their figures, and adds only a short Low-High key.
